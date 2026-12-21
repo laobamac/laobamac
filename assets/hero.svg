@@ -1,0 +1,256 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="laobamac — Kernel, OpenCore, macOS Systems Engineering">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0a1022"/>
+      <stop offset="100%" stop-color="#060913"/>
+    </linearGradient>
+
+    <radialGradient id="aurora1" cx="25%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34">
+        <animate attributeName="stop-opacity" values="0.22;0.42;0.22" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="aurora2" cx="80%" cy="65%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28">
+        <animate attributeName="stop-opacity" values="0.34;0.16;0.34" dur="11s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="55%" stop-color="#06b6d4" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="45%" stop-color="#7dd3fc"/>
+      <stop offset="75%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#a855f7" stop-opacity="1"/>
+      <stop offset="85%" stop-color="#34d399" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="outerClip">
+      <rect x="2" y="2" width="1196" height="316" rx="20"/>
+    </clipPath>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      .mono { font-family: 'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Noto Sans SC', Helvetica, Arial, sans-serif; }
+      @keyframes floatA {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(26px, -16px); }
+      }
+      @keyframes floatB {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(-24px, 18px); }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @keyframes scan {
+        0% { transform: translateY(-60px); }
+        100% { transform: translateY(340px); }
+      }
+      @keyframes dashFlow {
+        to { stroke-dashoffset: -140; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes waveShift {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-240px); }
+      }
+      .orb-a { animation: floatA 12s ease-in-out infinite; }
+      .orb-b { animation: floatB 14s ease-in-out infinite; }
+      .ring-cw { transform-origin: 985px 156px; animation: spinSlow 28s linear infinite; }
+      .ring-ccw { transform-origin: 985px 156px; animation: spinRev 19s linear infinite; }
+      .ring-fast { transform-origin: 985px 156px; animation: spinSlow 11s linear infinite; }
+      .pulse { animation: pulse 2.8s ease-in-out infinite; }
+      .scanline { animation: scan 7s linear infinite; }
+      .trace { stroke-dasharray: 10 18; animation: dashFlow 3.5s linear infinite; }
+      .cursor { animation: blink 1.05s steps(1) infinite; }
+      .wave { animation: waveShift 9s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#outerClip)">
+    <!-- Deep obsidian backdrop -->
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+
+    <!-- Living aurora blobs -->
+    <g class="orb-a">
+      <ellipse cx="260" cy="90" rx="340" ry="190" fill="url(#aurora1)"/>
+    </g>
+    <g class="orb-b">
+      <ellipse cx="960" cy="215" rx="330" ry="185" fill="url(#aurora2)"/>
+    </g>
+
+    <!-- Subtle scanline -->
+    <rect class="scanline" x="0" y="0" width="1200" height="54" fill="url(#scanGrad)"/>
+
+    <!-- Circuit traces on background -->
+    <g fill="none" stroke-width="1.3" opacity="0.55">
+      <path d="M 0 258 L 195 258 L 225 228 L 545 228" stroke="#1e293b"/>
+      <path class="trace" d="M 0 258 L 195 258 L 225 228 L 545 228" stroke="#38bdf8"/>
+      <path d="M 650 68 L 780 68 L 810 98 L 885 98" stroke="#1e293b"/>
+      <path class="trace" d="M 650 68 L 780 68 L 810 98 L 885 98" stroke="#a855f7"/>
+      <path d="M 1095 226 L 1140 226 L 1165 252 L 1200 252" stroke="#1e293b"/>
+      <path class="trace" d="M 1095 226 L 1140 226 L 1165 252 L 1200 252" stroke="#34d399"/>
+    </g>
+
+    <!-- Top macOS-style status bar -->
+    <g transform="translate(42, 34)">
+      <circle cx="8" cy="8" r="5.5" fill="#ff5f56"/>
+      <circle cx="26" cy="8" r="5.5" fill="#ffbd2e"/>
+      <circle cx="44" cy="8" r="5.5" fill="#27c93f"/>
+      <text x="68" y="12" class="mono" font-size="12.5" fill="#64748b" letter-spacing="0.8">laobamac@darwin-xnu — OpenCore / Kext / macOS Systems Lab</text>
+    </g>
+
+    <!-- Live status pill top-right -->
+    <g transform="translate(944, 26)">
+      <rect width="214" height="28" rx="14" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#34d399" filter="url(#glow)">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="29" y="18" class="mono" font-size="11.5" fill="#cbd5e1">HARBIN · UTC+8 · ONLINE</text>
+    </g>
+
+    <!-- Left hero content -->
+    <g transform="translate(46, 92)">
+      <!-- Eyebrow poem -->
+      <text x="0" y="0" class="sans" font-size="13.5" fill="#94a3b8" letter-spacing="2.2">春风得意马蹄疾，一日看尽长安花</text>
+
+      <!-- Display handle -->
+      <text x="0" y="64" class="sans" font-size="60" font-weight="800" fill="url(#titleGrad)" letter-spacing="-1.5">laobamac</text>
+
+      <!-- Chinese name + identity badge -->
+      <g transform="translate(298, 28)">
+        <rect width="124" height="30" rx="8" fill="#0f172a" fill-opacity="0.9" stroke="#38bdf8" stroke-opacity="0.45"/>
+        <text x="62" y="20" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#e2e8f0" letter-spacing="1">王孝慈 · KEXT</text>
+      </g>
+
+      <!-- Glowing divider bar -->
+      <rect x="0" y="82" width="520" height="2.2" rx="1.1" fill="url(#accentLine)"/>
+
+      <!-- Subtitle -->
+      <text x="0" y="114" class="sans" font-size="16.5" fill="#cbd5e1" font-weight="400">
+        macOS Kernel Engineer · OpenCore Architect · Live Wallpaper Creator
+      </text>
+
+      <!-- Animated command line -->
+      <g transform="translate(0, 146)">
+        <rect width="584" height="38" rx="10" fill="#0b1220" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/>
+        <text x="16" y="24" class="mono" font-size="13" fill="#34d399">❯</text>
+        <text x="34" y="24" class="mono" font-size="13" fill="#7dd3fc">kextload</text>
+        <text x="108" y="24" class="mono" font-size="13" fill="#e2e8f0">SimpleHDA · MirageWallpaper · OCLP-Mod · SimpleBCM</text>
+        <rect class="cursor" x="514" y="11" width="8" height="16" rx="1.5" fill="#38bdf8"/>
+      </g>
+    </g>
+
+    <!-- Right orbital Darwin / Silicon core sculpture -->
+    <g>
+      <!-- Outer static frame halo -->
+      <circle cx="985" cy="156" r="102" fill="none" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="985" cy="156" r="78" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 6"/>
+
+      <!-- Rotating outer dashed arc -->
+      <g class="ring-cw">
+        <circle cx="985" cy="156" r="96" fill="none" stroke="url(#ringGrad)" stroke-width="2.2" stroke-dasharray="72 34 22 44" stroke-linecap="round"/>
+        <circle cx="985" cy="60" r="4.5" fill="#38bdf8" filter="url(#glow)"/>
+        <circle cx="1081" cy="156" r="3.5" fill="#a855f7" filter="url(#glow)"/>
+      </g>
+
+      <!-- Counter-rotating mid ring -->
+      <g class="ring-ccw">
+        <circle cx="985" cy="156" r="72" fill="none" stroke="#7dd3fc" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="38 20 12 24" stroke-linecap="round"/>
+        <circle cx="913" cy="156" r="3.8" fill="#34d399" filter="url(#glow)"/>
+      </g>
+
+      <!-- Inner fast arc -->
+      <g class="ring-fast">
+        <circle cx="985" cy="156" r="50" fill="none" stroke="#c084fc" stroke-opacity="0.7" stroke-width="1.6" stroke-dasharray="45 120" stroke-linecap="round"/>
+      </g>
+
+      <!-- Core hexagonal chip -->
+      <g transform="translate(985, 156)">
+        <polygon points="0,-36 31,-18 31,18 0,36 -31,18 -31,-18" fill="#0b1224" stroke="url(#ringGrad)" stroke-width="2"/>
+        <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-12" fill="#111c36" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1"/>
+        <text x="0" y="-2" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#f8fafc">XNU</text>
+        <text x="0" y="13" text-anchor="middle" class="mono" font-size="9.5" fill="#7dd3fc">EFI · OC</text>
+      </g>
+
+      <!-- Telemetry badges around orbital -->
+      <g transform="translate(744, 108)">
+        <rect width="124" height="44" rx="10" fill="#0b1220" fill-opacity="0.88" stroke="#1e293b"/>
+        <text x="14" y="19" class="mono" font-size="10" fill="#64748b">TOTAL STARS</text>
+        <text x="14" y="36" class="mono" font-size="15" font-weight="700" fill="#38bdf8">3.1k+ ★</text>
+      </g>
+
+      <g transform="translate(744, 166)">
+        <rect width="124" height="44" rx="10" fill="#0b1220" fill-opacity="0.88" stroke="#1e293b"/>
+        <text x="14" y="19" class="mono" font-size="10" fill="#64748b">REPOSITORIES</text>
+        <text x="14" y="36" class="mono" font-size="15" font-weight="700" fill="#c084fc">50+ OSS</text>
+      </g>
+    </g>
+
+    <!-- Bottom animated signal wave -->
+    <g opacity="0.45" transform="translate(0, 286)">
+      <g class="wave">
+        <path d="M 0 14 Q 60 -6 120 14 T 240 14 T 360 14 T 480 14 T 600 14 T 720 14 T 840 14 T 960 14 T 1080 14 T 1200 14 T 1320 14 T 1440 14" fill="none" stroke="url(#accentLine)" stroke-width="1.5"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="2" y="2" width="1196" height="316" rx="20" fill="none" stroke="url(#cardBorder)" stroke-width="1.5"/>
+</svg>

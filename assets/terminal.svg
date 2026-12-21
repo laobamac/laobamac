@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 286" width="100%" height="286" role="img" aria-label="laobamac interactive system profile terminal">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0d1424"/>
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="bar3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="bar4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <clipPath id="termClip">
+      <rect x="2" y="2" width="1196" height="282" rx="16"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Noto Sans SC', sans-serif; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-160px); }
+        100% { transform: translateX(460px); }
+      }
+      .cur { animation: blink 1s steps(1) infinite; }
+      .glow-dot { animation: breathe 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#termClip)">
+    <rect width="1200" height="286" fill="url(#termBg)"/>
+
+    <!-- Window titlebar -->
+    <rect x="0" y="0" width="1200" height="38" fill="#0f172a" fill-opacity="0.92"/>
+    <line x1="0" y1="38" x2="1200" y2="38" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="24" cy="19" r="5.5" fill="#ff5f56"/>
+    <circle cx="42" cy="19" r="5.5" fill="#ffbd2e"/>
+    <circle cx="60" cy="19" r="5.5" fill="#27c93f"/>
+    <text x="600" y="23" text-anchor="middle" class="mono" font-size="12" fill="#94a3b8">zsh — fastfetch --profile laobamac</text>
+
+    <!-- Vertical split divider -->
+    <line x1="650" y1="54" x2="650" y2="268" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Left pane: system profile JSON / neofetch style -->
+    <g transform="translate(30, 66)">
+      <text x="0" y="0" class="mono" font-size="13" fill="#34d399">laobamac@macOS-Tahoe</text>
+      <text x="164" y="0" class="mono" font-size="13" fill="#64748b">~ %</text>
+      <text x="196" y="0" class="mono" font-size="13" fill="#e2e8f0">cat ~/.profile.toml</text>
+
+      <g transform="translate(0, 28)" class="mono" font-size="13">
+        <text x="0" y="0" fill="#64748b">[identity]</text>
+        <text x="0" y="24" fill="#7dd3fc">handle</text>
+        <text x="98" y="24" fill="#64748b">=</text>
+        <text x="116" y="24" fill="#f8fafc">"laobamac"</text>
+        <text x="218" y="24" fill="#64748b"># 王孝慈 · 这货绝对不是laobamac</text>
+
+        <text x="0" y="48" fill="#7dd3fc">location</text>
+        <text x="98" y="48" fill="#64748b">=</text>
+        <text x="116" y="48" fill="#fbbf24">"Harbin, China (UTC+8)"</text>
+
+        <text x="0" y="72" fill="#7dd3fc">focus</text>
+        <text x="98" y="72" fill="#64748b">=</text>
+        <text x="116" y="72" fill="#a78bfa">["XNU Kext", "OpenCore", "OCLP-Mod", "macOS Tahoe"]</text>
+
+        <text x="0" y="96" fill="#7dd3fc">hardware</text>
+        <text x="98" y="96" fill="#64748b">=</text>
+        <text x="116" y="96" fill="#34d399">"AppleHDA · Broadcom · MediaTek MT792x · PVE"</text>
+
+        <text x="0" y="128" fill="#64748b">[availability]</text>
+        <text x="0" y="152" fill="#7dd3fc">status</text>
+        <text x="98" y="152" fill="#64748b">=</text>
+        <text x="116" y="152" fill="#f472b6">"Senior High School Student (高三在读)"</text>
+
+        <text x="0" y="176" fill="#7dd3fc">contact</text>
+        <text x="98" y="176" fill="#64748b">=</text>
+        <text x="116" y="176" fill="#cbd5e1">"Mon–Sat 23:00+ / Sun 10:00–22:00 (UTC+8)"</text>
+      </g>
+
+      <rect class="cur" x="462" y="191" width="8" height="15" rx="1.5" fill="#38bdf8"/>
+    </g>
+
+    <!-- Right pane: Domain Radar / Capability Telemetry -->
+    <g transform="translate(684, 66)">
+      <text x="0" y="0" class="mono" font-size="12.5" fill="#94a3b8" letter-spacing="1.4">ENGINEERING DOMAINS · TELEMETRY</text>
+
+      <!-- Bar 1 -->
+      <g transform="translate(0, 30)">
+        <text x="0" y="0" class="sans" font-size="13" fill="#e2e8f0" font-weight="600">macOS Kernel &amp; Kext Bring-up (C / C++ / Lilu)</text>
+        <text x="480" y="0" text-anchor="end" class="mono" font-size="12" fill="#7dd3fc">98%</text>
+        <rect x="0" y="10" width="480" height="8" rx="4" fill="#1e293b"/>
+        <rect x="0" y="10" width="470" height="8" rx="4" fill="url(#bar1)">
+          <animate attributeName="width" values="455;472;455" dur="5s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+
+      <!-- Bar 2 -->
+      <g transform="translate(0, 78)">
+        <text x="0" y="0" class="sans" font-size="13" fill="#e2e8f0" font-weight="600">OpenCore · OCLP-Mod · Bootloader Architecture</text>
+        <text x="480" y="0" text-anchor="end" class="mono" font-size="12" fill="#c084fc">96%</text>
+        <rect x="0" y="10" width="480" height="8" rx="4" fill="#1e293b"/>
+        <rect x="0" y="10" width="460" height="8" rx="4" fill="url(#bar2)">
+          <animate attributeName="width" values="448;464;448" dur="6s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+
+      <!-- Bar 3 -->
+      <g transform="translate(0, 126)">
+        <text x="0" y="0" class="sans" font-size="13" fill="#e2e8f0" font-weight="600">Native macOS Apps &amp; Live Wallpaper Engine (Swift / C++)</text>
+        <text x="480" y="0" text-anchor="end" class="mono" font-size="12" fill="#34d399">94%</text>
+        <rect x="0" y="10" width="480" height="8" rx="4" fill="#1e293b"/>
+        <rect x="0" y="10" width="451" height="8" rx="4" fill="url(#bar3)">
+          <animate attributeName="width" values="438;454;438" dur="5.5s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+
+      <!-- Bar 4 -->
+      <g transform="translate(0, 174)">
+        <text x="0" y="0" class="sans" font-size="13" fill="#e2e8f0" font-weight="600">PVE Virtualization · Python / Shell Automation</text>
+        <text x="480" y="0" text-anchor="end" class="mono" font-size="12" fill="#fbbf24">91%</text>
+        <rect x="0" y="10" width="480" height="8" rx="4" fill="#1e293b"/>
+        <rect x="0" y="10" width="437" height="8" rx="4" fill="url(#bar4)">
+          <animate attributeName="width" values="424;440;424" dur="6.5s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="282" rx="16" fill="none" stroke="url(#termBorder)" stroke-width="1.3"/>
+</svg>

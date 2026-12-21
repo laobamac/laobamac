@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 18" width="100%" height="18" aria-hidden="true">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#34d399" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseDot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f8fafc" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes glide {
+        0% { transform: translateX(-180px); }
+        100% { transform: translateX(1220px); }
+      }
+      .beam { animation: glide 4.8s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    </style>
+  </defs>
+  <rect x="0" y="8" width="1200" height="1.6" fill="url(#divGrad)" opacity="0.55"/>
+  <rect class="beam" x="0" y="7" width="160" height="3.6" rx="1.8" fill="url(#pulseDot)"/>
+</svg>
