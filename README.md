@@ -125,9 +125,8 @@
   <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=laobamac&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&margin-h=12&column=6&rank=SSS,SS,S,AAA,AA,A" alt="GitHub Trophies" />
 </div>
 
-<!-- 开启 GitHub Actions 贪吃蛇工作流（.github/workflows/snake.yml）后，取消下方注释即可自动渲染“会吃的贡献图贪吃蛇” -->
-<!--
 <br />
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/laobamac/laobamac/output/github-contribution-grid-snake-dark.svg" />
@@ -135,7 +134,6 @@
     <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/laobamac/laobamac/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
--->
 
 <div align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
